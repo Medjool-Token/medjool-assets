@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="32" height="32">
+
+  <!-- Background -->
+  <circle cx="256" cy="256" r="256" fill="#090909"/>
+
+  <!-- Gold Ring -->
+  <circle cx="256" cy="256" r="232" fill="none" stroke="#D4AF37" stroke-width="18"/>
+  <circle cx="256" cy="256" r="212" fill="none" stroke="#9C8230" stroke-width="3"/>
+
+  <!-- Date Fruit -->
+  <ellipse cx="256" cy="260" rx="56" ry="98" fill="#6E2816"/>
+  <path d="M256 170
+           C236 225 235 315 256 350
+           C277 315 276 225 256 170 Z"
+        fill="#8C3A20" opacity="0.45"/>
+
+  <!-- Left Palm Leaf -->
+  <g fill="#1E5A34">
+    <!-- Spine -->
+    <path d="M200 165
+             C150 215 135 285 185 360"
+          stroke="#1E5A34" stroke-width="12" fill="none"/>
+
+    <!-- Leaflets -->
+    <path d="M192 195 L145 182 L148 191 L195 212 Z"/>
+    <path d="M185 220 L132 220 L138 230 L190 235 Z"/>
+    <path d="M178 245 L130 262 L138 270 L185 262 Z"/>
+    <path d="M176 270 L135 300 L144 306 L185 284 Z"/>
+    <path d="M180 300 L150 330 L160 335 L192 305 Z"/>
+  </g>
+
+  <!-- Right Palm Leaf -->
+  <g fill="#1E5A34">
+    <!-- Spine -->
+    <path d="M312 165
+             C362 215 377 285 327 360"
+          stroke="#1E5A34" stroke-width="12" fill="none"/>
+
+    <!-- Leaflets -->
+    <path d="M320 195 L367 182 L364 191 L317 212 Z"/>
+    <path d="M327 220 L380 220 L374 230 L322 235 Z"/>
+    <path d="M334 245 L382 262 L374 270 L327 262 Z"/>
+    <path d="M336 270 L377 300 L368 306 L327 284 Z"/>
+    <path d="M332 300 L362 330 L352 335 L320 305 Z"/>
+  </g>
+
+</svg>
